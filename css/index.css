@@ -1,0 +1,333 @@
+/* ==================== GLOBAL VARIABLES & RESET ==================== */
+:root {
+    --primary-color: #00d4ff;
+    --secondary-color: #02b3d8;
+    --bg-dark: #000000af;
+    --bg-card: #000000af;
+    --text-white: #ffffff;
+    --text-gray: #b3b9df;
+    --transition-speed: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ==================== HEADER (NAVBAR) STYLES ==================== */
+header {
+    background: rgba(10, 14, 39, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--primary-color);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Element ko corner aur center mein balance karne ke liye */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.1);
+}
+
+/* 1. Left Side: Logo */
+header > img {
+    max-height: 100px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* 2. Center: Search Bar Configuration */
+header input[type="text"] {
+    flex-grow: 1;
+    max-width: 400px;
+    margin-left: auto; /* Isse search bar automatic center mein push hoga */
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid var(--primary-color);
+    border-right: none; /* Button se chipkane ke liye right border remove kiya */
+    padding: 10px 20px;
+    color: var(--text-white);
+    font-size: 14px;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+    outline: none;
+    transition: all var(--transition-speed);
+}
+
+header input[type="text"]:focus {
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+header button[type="submit"] {
+    background: linear-gradient(135deg, var(--primary-color), #00ffaa);
+    border: none;
+    color: #000;
+    padding: 12px 25px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    margin-right: auto; /* Right elements ko door rakhne ke liye */
+    transition: transform var(--transition-speed), opacity var(--transition-speed);
+}
+
+header button[type="submit"]:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+/* 3. Right Side: Dropdowns (Account & Cart) */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-left: 15px;
+}
+
+.dropbtn {
+    background: transparent;
+    color: var(--text-white);
+    border: 2px solid var(--primary-color);
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all var(--transition-speed);
+}
+
+.dropdown:hover .dropbtn {
+    background: var(--primary-color);
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+}
+
+/* Dropdown Content Menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: var(--bg-card);
+    min-width: 240px;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 12px;
+    box-shadow: 0px 8px 24px rgba(0,0,0,0.5);
+    padding: 15px 0;
+    z-index: 1;
+}
+
+.dropdown-content h1 {
+    font-size: 14px;
+    color: var(--primary-color);
+    padding: 0 20px 10px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 5px;
+}
+
+.dropdown-content a {
+    color: var(--text-gray);
+    padding: 10px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    transition: all var(--transition-speed);
+}
+
+.dropdown-content a:hover {
+    background-color: rgba(0, 212, 255, 0.1);
+    color: var(--text-white);
+    padding-left: 25px; /* Sunder moving effect */
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* ==================== MAIN HERO SECTION ==================== */
+main {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+main section {
+    text-align: center;
+    margin-bottom: 5px;
+    background: linear-gradient(180deg, rgba(207, 177, 241, 0.945), transparent);
+    padding: 40px 20px;
+    border-radius: 20px;
+}
+
+main section h1 {
+    font-size: 2.5rem;
+    color: var(--text-white);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+main section p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ==================== PRODUCT GRID & CARDS ==================== */
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.product {
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    transition: all var(--transition-speed);
+    position: relative;
+    overflow: hidden;
+}
+
+.product::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), transparent);
+}
+
+.product:hover {
+    transform: translateY(-10px);
+    border-color: rgba(0, 212, 255, 0.3);
+    box-shadow: 0 15px 35px rgba(0, 212, 255, 0.1);
+}
+
+.product img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    transition: transform var(--transition-speed);
+}
+
+.product:hover img {
+    transform: scale(1.05);
+}
+
+.product h1 {
+    font-size: 18px;
+    color: var(--text-white);
+    margin-bottom: 20px;
+    height: 50px; /* Text line balance karne ke liye */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product button {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 10px 30px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 100%;
+    transition: all var(--transition-speed);
+}
+
+.product button:hover {
+    background: var(--primary-color);
+    color: #000;
+    box-shadow: 0 5px 15px rgba(0, 212, 255, 0.3);
+}
+
+/* ==================== FOOTER STYLES ==================== */
+footer {
+    background: #060919;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 40px 20px 20px 20px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+footer .ABOUT {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+footer div {
+    display: inline-block;
+    margin: 0 15px 15px 15px;
+}
+
+footer a {
+    color: var(--text-gray);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color var(--transition-speed);
+}
+
+footer a:hover {
+    color: var(--primary-color);
+}
+
+footer p {
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 13px;
+    margin-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 20px;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    
+    header input[type="text"] {
+        margin-left: 0;
+        max-width: 100%;
+    }
+    
+    header button[type="submit"] {
+        margin-right: 0;
+    }
+    
+    .dropdown {
+        margin: 5px 0;
+        width: 100%;
+    }
+    
+    .dropbtn {
+        width: 100%;
+    }
+    
+    .dropdown-content {
+        position: relative;
+        width: 100%;
+    }
+}

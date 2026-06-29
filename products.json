@@ -1,0 +1,220 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Apple",
+      "image": "image/apple01.png",
+      "price": 79000
+    },
+    {
+      "id": 2,
+      "name": "Apple",
+      "image": "image/apple02.png",
+      "price": 32000
+    },
+    {
+      "id": 3,
+      "name": "Apple",
+      "image": "image/apple03.png",
+      "price": 35000
+    },
+    {
+      "id": 4,
+      "name": "Apple",
+      "image": "image/apple04.png",
+      "price": 47000
+    },
+    {
+      "id": 5,
+      "name": "Apple",
+      "image": "image/apple05.png",
+      "price": 49000
+    },
+    {
+      "id": 6,
+      "name": "Apple",
+      "image": "image/apple06.png",
+      "price": 55000
+    },
+    {
+      "id": 7,
+      "name": "Apple",
+      "image": "image/Apple07.png",
+      "price": 45000
+    },
+    {
+      "id": 8,
+      "name": "Apple",
+      "image": "image/Apple08.png",
+      "price": 66000
+    },
+    {
+      "id": 9,
+      "name": "Apple",
+      "image": "image/Apple09.png",
+      "price": 48000
+    },
+    {
+      "id": 10,
+      "name": "Samsung",
+      "image": "image/samsung01.png",
+      "price": 89999
+    },
+    {
+      "id": 11,
+      "name": "Samsung",
+      "image": "image/samsung02.png",
+      "price": 11000
+    },
+    {
+      "id": 12,
+      "name": "Samsung",
+      "image": "image/samsung03.png",
+      "price": 12500
+    },
+    {
+      "id": 13,
+      "name": "Samsung",
+      "image": "image/samsung04.png",
+      "price": 20000
+    },
+    {
+      "id": 14,
+      "name": "Samsung",
+      "image": "image/samsung05.png",
+      "price": 19000
+    },
+    {
+      "id": 15,
+      "name": "Samsung",
+      "image": "image/samsung06.png",
+      "price": 16000
+    },
+    {
+      "id": 16,
+      "name": "Samsung",
+      "image": "image/samsung07.png",
+      "price": 13000
+    },
+    {
+      "id": 17,
+      "name": "Samsung",
+      "image": "image/samsung08.png",
+      "price": 14000
+    },
+    {
+      "id": 18,
+      "name": "Samsung",
+      "image": "image/samsung09.png",
+      "price": 15500
+    },
+    {
+      "id": 19,
+      "name": "OnePlus",
+      "image": "image/One01.png",
+      "price": 34000
+    },
+    {
+      "id": 20,
+      "name": "OnePlus",
+      "image": "image/One02.png",
+      "price": 25000
+    },
+    {
+      "id": 21,
+      "name": "OnePlus",
+      "image": "image/One03.png",
+      "price": 20000
+    },
+    {
+      "id": 22,
+      "name": "OnePlus",
+      "image": "image/One04.png",
+      "price": 36000
+    },
+    {
+      "id": 23,
+      "name": "Realme",
+      "image": "image/r01.png",
+      "price": 35000
+    },
+    {
+      "id": 24,
+      "name": "Realme",
+      "image": "image/r02.png",
+      "price": 10000
+    },
+    {
+      "id": 25,
+      "name": "Realme",
+      "image": "image/r03.png",
+      "price": 13000
+    },
+    {
+      "id": 26,
+      "name": "Realme",
+      "image": "image/r04.png",
+      "price": 12000
+    },
+    {
+      "id": 27,
+      "name": "Xiaomi",
+      "image": "image/mi01.png",
+      "price": 35000
+    },
+    {
+      "id": 28,
+      "name": "Xiaomi",
+      "image": "image/mi02.png",
+      "price": 25000
+    },
+    {
+      "id": 29,
+      "name": "Xiaomi",
+      "image": "image/mi03.png",
+      "price": 22000
+    },
+    {
+      "id": 30,
+      "name": "Xiaomi",
+      "image": "image/mi04.png",
+      "price": 30000
+    },
+    {
+      "id": 31,
+      "name": "Xiaomi",
+      "image": "image/mi05.png",
+      "price": 23000
+    },
+    {
+      "id": 32,
+      "name": "Xiaomi",
+      "image": "image/mi06.png",
+      "price": 24000
+    },
+    {
+      "id": 33,
+      "name": "Vivo",
+      "image": "image/v01.png",
+      "price": 29000
+    },
+    {
+      "id": 34,
+      "name": "Vivo",
+      "image": "image/v02.png",
+      "price": 20000
+    },
+    {
+      "id": 35,
+      "name": "Vivo",
+      "image": "image/v03.png",
+      "price": 25000
+    },
+    {
+      "id": 36,
+      "name": "Vivo",
+      "image": "image/v04.png",
+      "price": 30000
+    }
+  ]
+}
